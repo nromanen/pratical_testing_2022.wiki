@@ -1,4 +1,4 @@
-Vita- Privacy Policy, change language
+Vita- [Password Recovery](https://github.com/nromanen/pratical_testing_2022/issues/4#issuecomment-1229408047)
 
 Liza - My Parcels History
 
