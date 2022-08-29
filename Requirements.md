@@ -1,6 +1,6 @@
 Vita- Privacy Policy, change language
 
-Liza - 
+Liza - My Parcels History
 
 Liubomyr - Parcel Filter
 
