@@ -1,4 +1,4 @@
-Vita- Privacy Policy, change language
+Vita- Recovery password
 
 Liza - My Parcels History
 
