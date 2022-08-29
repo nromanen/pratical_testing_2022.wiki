@@ -1,4 +1,4 @@
-Vita- Recovery password 
+Vita- Password recovery  
 
 Liza - My Parcels History
 
