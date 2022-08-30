@@ -11,3 +11,5 @@ Nikita - Partners' websites, Changing information in Profile, Changing password
 NataliaF - [Login with Google](https://github.com/nromanen/pratical_testing_2022/issues/6)
 
 Iryna991 - [Registration](https://github.com/nromanen/pratical_testing_2022/issues/21)
+
+Mihail - [Parcel seach by Track number](https://github.com/nromanen/pratical_testing_2022/issues/9#issue-1353416586)
