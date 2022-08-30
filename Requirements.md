@@ -13,3 +13,5 @@ NataliaF - [Login with Google](https://github.com/nromanen/pratical_testing_2022
 Iryna991 - [Registration](https://github.com/nromanen/pratical_testing_2022/issues/21)
 
 Mihail - [Parcel seach by Track number](https://github.com/nromanen/pratical_testing_2022/issues/9#issue-1353416586)
+
+NataliaV - [Search by text](https://github.com/nromanen/pratical_testing_2022/issues/22)
