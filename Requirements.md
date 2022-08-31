@@ -15,3 +15,7 @@ Iryna991 - [Registration](https://github.com/nromanen/pratical_testing_2022/issu
 Mihail - [Parcel seach by Track number](https://github.com/nromanen/pratical_testing_2022/issues/9#issue-1353416586)
 
 NataliaV - [Search by text](https://github.com/nromanen/pratical_testing_2022/issues/22)
+
+Viktoriia - [Privacy Policy](https://github.com/nromanen/pratical_testing_2022/issues/20)
+
+Viktoriia - [Language change](https://github.com/nromanen/pratical_testing_2022/issues/19)
