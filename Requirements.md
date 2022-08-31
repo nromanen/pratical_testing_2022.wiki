@@ -4,7 +4,7 @@ Liza - [My Parcels History](https://github.com/nromanen/pratical_testing_2022/is
 
 Liubomyr - Parcel Filter
 
-Dasha - Login
+Dasha - [Login](https://github.com/nromanen/pratical_testing_2022/issues/13)
 
 Nikita - Partners' websites, Changing information in Profile, Changing password
 
