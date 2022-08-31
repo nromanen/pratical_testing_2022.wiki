@@ -2,7 +2,7 @@ Vita- [Password Recovery](https://github.com/nromanen/pratical_testing_2022/issu
 
 Liza - [My Parcels History](https://github.com/nromanen/pratical_testing_2022/issues/5)
 
-Liubomyr - [Parcel Filter] (https://github.com/nromanen/pratical_testing_2022/issues/7)
+Liubomyr - [Parcel Filter](https://github.com/nromanen/pratical_testing_2022/issues/7)
 
 Dasha - [Login](https://github.com/nromanen/pratical_testing_2022/issues/13)
 
