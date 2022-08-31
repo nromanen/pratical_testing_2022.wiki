@@ -6,7 +6,7 @@ Liubomyr - [Parcel Filter](https://github.com/nromanen/pratical_testing_2022/iss
 
 Dasha - [Login](https://github.com/nromanen/pratical_testing_2022/issues/13)
 
-Nikita - Partners' websites, Changing information in Profile, Changing password
+Nikita - [Partners' websites](https://github.com/nromanen/pratical_testing_2022/issues/10), [Changing information in Profile](https://github.com/nromanen/pratical_testing_2022/issues/11), [Changing password](https://github.com/nromanen/pratical_testing_2022/issues/12)
 
 NataliaF - [Login with Google](https://github.com/nromanen/pratical_testing_2022/issues/6)
 
