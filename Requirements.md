@@ -1,4 +1,4 @@
-Vita- [Password Recovery](https://github.com/nromanen/pratical_testing_2022/issues/4#issuecomment-1229408047)
+Vita- [Password Recovery](https://github.com/nromanen/pratical_testing_2022/issues/4#issuecomment-1229408047) , [Search by photo](https://github.com/nromanen/pratical_testing_2022/issues/25#issue-1358294546)
 
 Liza - [My Parcels History](https://github.com/nromanen/pratical_testing_2022/issues/5)
 
