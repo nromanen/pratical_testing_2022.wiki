@@ -138,7 +138,7 @@ To complete the order user should click “Yes” and after redirection to the C
 
 
  
-Variant 7 – Misha, Vika
+Variant 7 – [Misha](https://www.notion.so/Test-Design-Technique-61f43884c4eb4d71b2339b57d2f41e9c), Vika
 1.	Equivalence partitioning and Boundary value analysis
 Student has to get at least 20 score to successfully pass the 1st step of entrance exam and to be allowed to move to the next one. If student managed to get more than 36 score he will be automatically enrolled to the university. The maximum that he can get is 40 score. 
 
