@@ -1,4 +1,4 @@
-Vita- [Password Recovery](https://github.com/nromanen/pratical_testing_2022/issues/4#issuecomment-1229408047) , [Search by QR code](https://github.com/nromanen/pratical_testing_2022/issues/25#issue-1358294546) [Log in with Facebook](https://github.com/nromanen/pratical_testing_2022/issues/94#issuecomment-1257023707)
+Vita- [Password Recovery](https://github.com/nromanen/pratical_testing_2022/issues/4#issuecomment-1229408047) , [Search by QR code](https://github.com/nromanen/pratical_testing_2022/issues/25#issue-1358294546), [Log in with Facebook](https://github.com/nromanen/pratical_testing_2022/issues/94#issuecomment-1257023707), [Registration with Facebook](https://github.com/nromanen/pratical_testing_2022/issues/95#issuecomment-1257028077)
 
 Liza - [My Parcels History](https://github.com/nromanen/pratical_testing_2022/issues/5)
 
